@@ -1,0 +1,1 @@
+artık emoji atabiliyor
